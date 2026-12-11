@@ -6,4 +6,4 @@ msgstr ""
 
 #: src/lib/taon-loading-content/taon-loading-content.component.html:13
 msgid "Loading content..."
-msgstr ""
+msgstr "Loading content..."

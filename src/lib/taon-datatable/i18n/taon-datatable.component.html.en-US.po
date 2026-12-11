@@ -6,7 +6,7 @@ msgstr ""
 
 #: src/lib/taon-datatable/taon-datatable.component.html:15
 msgid "Search..."
-msgstr ""
+msgstr "Search..."
 
 #: src/lib/taon-datatable/taon-datatable.component.html:38
 msgid "Filters"
@@ -14,7 +14,7 @@ msgstr "Filters"
 
 #: src/lib/taon-datatable/taon-datatable.component.html:52
 msgid "Refresh"
-msgstr ""
+msgstr "Refresh"
 
 #: src/lib/taon-datatable/taon-datatable.component.html:66
 msgid "Add"

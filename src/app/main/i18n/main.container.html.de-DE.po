@@ -13,5 +13,5 @@ msgid "Taon Admin v1.0"
 msgstr "Taon Admin v1.0"
 
 #: src/app/main/main.container.html:22
-msgid "Conetn footer Admin v1.0"
-msgstr "Verknüpfung Fußbüro Admin v1.0"
+msgid "Content footer Admin v1.0"
+msgstr "Inhaltsfußzeile von Admin v1.0"

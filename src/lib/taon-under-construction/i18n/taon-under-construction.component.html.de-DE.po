@@ -6,4 +6,4 @@ msgstr ""
 
 #: src/lib/taon-under-construction/taon-under-construction.component.html:12
 msgid "Work in progress"
-msgstr "Arbeiten im Vorgang"
+msgstr "In Arbeit"

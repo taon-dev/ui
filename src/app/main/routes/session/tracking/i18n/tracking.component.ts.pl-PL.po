@@ -6,7 +6,7 @@ msgstr ""
 
 #: src/app/main/routes/session/tracking/tracking.component.ts:45
 msgid "ID"
-msgstr "Posiadanie dowodu"
+msgstr "ID"
 
 #: src/app/main/routes/session/tracking/tracking.component.ts:50
 msgid "NAME"

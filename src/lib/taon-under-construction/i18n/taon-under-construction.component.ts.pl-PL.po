@@ -6,8 +6,8 @@ msgstr ""
 
 #: src/lib/taon-under-construction/taon-under-construction.component.ts:19
 msgid "Coming soon"
-msgstr "Zaraz przyjdę."
+msgstr "Już wkrótce"
 
 #: src/lib/taon-under-construction/taon-under-construction.component.ts:22
 msgid "This section is currently under construction and will be available soon."
-msgstr "Obecnie budowa tej części jest w toku i wkrótce będzie dostępna."
+msgstr "Ta sekcja jest obecnie w przygotowaniu i będzie wkrótce dostępna."

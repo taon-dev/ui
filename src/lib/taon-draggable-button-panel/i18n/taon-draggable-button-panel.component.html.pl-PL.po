@@ -9,22 +9,22 @@ msgstr ""
 #: src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.html:59
 #: src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.html:62
 msgid "Restore panel"
-msgstr ""
+msgstr "Przywróć panel"
 
 #: src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.html:58
 #: src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.html:61
 #: src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.html:59
 #: src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.html:62
 msgid "Minimize panel"
-msgstr ""
+msgstr "Minimalizuj panel"
 
 #: src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.html:72
 msgid "Copy whole website as image"
-msgstr ""
+msgstr "Skopiuj całą stronę jako obraz"
 
 #: src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.html:79
 msgid "Copy Taon Admin as image"
-msgstr ""
+msgstr "Skopiuj panel Taon Admin jako obraz"
 
 #: src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.html:88
 msgid "Window mode"
@@ -36,7 +36,7 @@ msgstr "Tryb pełnoekranowy"
 
 #: src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.html:108
 msgid "Lock full screen"
-msgstr "Tryb pełnoekranowy zablokowany"
+msgstr "Zablokuj pełny ekran"
 
 #: src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.html:116
 msgid "Unlock"
@@ -44,4 +44,4 @@ msgstr "Odblokuj"
 
 #: src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.html:127
 msgid "Close admin panel"
-msgstr "/ Zamknij panel admin"
+msgstr "Zamknij panel administracyjny"

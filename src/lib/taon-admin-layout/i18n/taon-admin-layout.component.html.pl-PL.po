@@ -6,14 +6,14 @@ msgstr ""
 
 #: src/lib/taon-admin-layout/taon-admin-layout.component.html:17
 msgid "Toggle admin menu"
-msgstr "Przełącz menu admin"
+msgstr "Przełącz menu administracyjne"
 
 #: src/lib/taon-admin-layout/taon-admin-layout.component.html:34
 #: src/lib/taon-admin-layout/taon-admin-layout.component.html:42
 #: src/lib/taon-admin-layout/taon-admin-layout.component.html:43
 #: src/lib/taon-admin-layout/taon-admin-layout.component.html:245
 msgid "Search admin pages"
-msgstr ""
+msgstr "Szukaj stron administracyjnych"
 
 #: src/lib/taon-admin-layout/taon-admin-layout.component.html:118
 #: src/lib/taon-admin-layout/taon-admin-layout.component.html:254
@@ -22,12 +22,12 @@ msgstr "Ładowanie..."
 
 #: src/lib/taon-admin-layout/taon-admin-layout.component.html:250
 msgid "Start typing to see results"
-msgstr ""
+msgstr "Zacznij pisać, aby zobaczyć wyniki"
 
 #: src/lib/taon-admin-layout/taon-admin-layout.component.html:258
 msgid "Unable to load search results"
-msgstr ""
+msgstr "Nie można załadować wyników wyszukiwania"
 
 #: src/lib/taon-admin-layout/taon-admin-layout.component.html:273
 msgid "No results found"
-msgstr ""
+msgstr "Nie znaleziono wyników"

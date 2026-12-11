@@ -9,38 +9,38 @@ msgstr ""
 #: src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.html:59
 #: src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.html:62
 msgid "Restore panel"
-msgstr ""
+msgstr "Restore panel"
 
 #: src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.html:58
 #: src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.html:61
 #: src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.html:59
 #: src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.html:62
 msgid "Minimize panel"
-msgstr ""
+msgstr "Minimize panel"
 
 #: src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.html:72
 msgid "Copy whole website as image"
-msgstr ""
+msgstr "Copy whole website as image"
 
 #: src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.html:79
 msgid "Copy Taon Admin as image"
-msgstr ""
+msgstr "Copy Taon Admin as image"
 
 #: src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.html:88
 msgid "Window mode"
-msgstr ""
+msgstr "Window mode"
 
 #: src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.html:98
 msgid "Full screen"
-msgstr ""
+msgstr "Full screen"
 
 #: src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.html:108
 msgid "Lock full screen"
-msgstr ""
+msgstr "Lock full screen"
 
 #: src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.html:116
 msgid "Unlock"
-msgstr ""
+msgstr "Unlock"
 
 #: src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.html:127
 msgid "Close admin panel"

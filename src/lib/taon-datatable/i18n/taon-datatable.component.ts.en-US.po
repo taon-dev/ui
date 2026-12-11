@@ -14,4 +14,4 @@ msgstr "NAME"
 
 #: src/lib/taon-datatable/taon-datatable.component.ts:135
 msgid "No records found"
-msgstr ""
+msgstr "No records found"

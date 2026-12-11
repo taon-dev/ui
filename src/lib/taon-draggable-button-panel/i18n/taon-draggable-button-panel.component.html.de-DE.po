@@ -9,22 +9,22 @@ msgstr ""
 #: src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.html:59
 #: src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.html:62
 msgid "Restore panel"
-msgstr ""
+msgstr "Panel wiederherstellen"
 
 #: src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.html:58
 #: src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.html:61
 #: src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.html:59
 #: src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.html:62
 msgid "Minimize panel"
-msgstr ""
+msgstr "Panel minimieren"
 
 #: src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.html:72
 msgid "Copy whole website as image"
-msgstr ""
+msgstr "Gesamte Website als Bild kopieren"
 
 #: src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.html:79
 msgid "Copy Taon Admin as image"
-msgstr ""
+msgstr "Taon Admin als Bild kopieren"
 
 #: src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.html:88
 msgid "Window mode"
@@ -44,4 +44,4 @@ msgstr "Entsperren"
 
 #: src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.html:127
 msgid "Close admin panel"
-msgstr "Schließen Sie das Admin-Panel"
+msgstr "Admin-Bereich schließen"

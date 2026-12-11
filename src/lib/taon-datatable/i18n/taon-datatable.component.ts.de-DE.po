@@ -6,7 +6,7 @@ msgstr ""
 
 #: src/lib/taon-datatable/taon-datatable.component.ts:61
 msgid "ID"
-msgstr "Ausweis"
+msgstr "ID"
 
 #: src/lib/taon-datatable/taon-datatable.component.ts:65
 msgid "NAME"
@@ -14,4 +14,4 @@ msgstr "Name"
 
 #: src/lib/taon-datatable/taon-datatable.component.ts:135
 msgid "No records found"
-msgstr ""
+msgstr "Keine Datensätze gefunden"
